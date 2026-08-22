@@ -1,0 +1,23 @@
+# EduMitra-AI Minimal Production Requirements
+
+# Web Server & Core API
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+pydantic>=2.10.0
+python-dotenv>=1.0.0
+slowapi>=0.1.9
+python-multipart>=0.0.20
+
+# AI Provider Clients
+google-genai>=1.15.0
+openai>=1.93.0
+
+# Database & Vector Search
+supabase>=2.10.0
+
+# Document & Content Ingestion
+youtube-transcript-api>=0.6.3
+pymupdf>=1.24.0
+
+# PDF Export & Document Generation
+fpdf2>=2.8.0
